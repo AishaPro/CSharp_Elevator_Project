@@ -1,0 +1,17 @@
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.Properties.Resources.resources
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.csproj.GenerateResource.cache
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.AssemblyInfoInputs.cache
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.AssemblyInfo.cs
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.csproj.CoreCompileInputs.cache
+C:\Users\saish\source\repos\CSS_ASS\bin\Debug\net8.0-windows\CSS_ASS.exe
+C:\Users\saish\source\repos\CSS_ASS\bin\Debug\net8.0-windows\CSS_ASS.deps.json
+C:\Users\saish\source\repos\CSS_ASS\bin\Debug\net8.0-windows\CSS_ASS.runtimeconfig.json
+C:\Users\saish\source\repos\CSS_ASS\bin\Debug\net8.0-windows\CSS_ASS.dll
+C:\Users\saish\source\repos\CSS_ASS\bin\Debug\net8.0-windows\CSS_ASS.pdb
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.dll
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\refint\CSS_ASS.dll
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.pdb
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\CSS_ASS.genruntimeconfig.cache
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\ref\CSS_ASS.dll
+C:\Users\saish\source\repos\CSS_ASS\obj\Debug\net8.0-windows\ElevatorProject.Form1.resources
